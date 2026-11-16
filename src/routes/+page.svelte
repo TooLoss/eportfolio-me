@@ -90,7 +90,8 @@
             {t('hero.bio', $locale)}
         </p>
         <Flex>
-            <Button variant="default">{t('hero.resume', $locale)}</Button>
+            <!-- resume -->
+            <Button variant="default" target="_blank" href="/resume.pdf">{t('hero.resume', $locale)}</Button>
         </Flex>
     </Stack>
 </Header>
