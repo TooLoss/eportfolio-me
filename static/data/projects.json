@@ -6,7 +6,18 @@
         "url": "https://github.com/TooLoss/document-scan-python",
         "stacks": ["Python", "C++"],
         "tags": ["Algorithms & Simulation", "Systems & Low-Level"],
-        "images": ["showcase/tipe1.webp"]
+        "images": ["/showcase/tipe1.webp"],
+        "why": [
+            "Developed during my CPGE (MPSI/MP) for the national TIPE research project. The goal was to deeply understand the mathematical foundations of computer vision, specifically projective geometry, linear algebra, and morphological image processing, without relying on black-box libraries like OpenCV."
+        ],
+        "how": [
+            "Prototyped the full pipeline in pure Python before accelerating critical loops with Numba JIT compilation, then re-engineered the entire engine from scratch in C++ with custom 2D matrix structures and Gaussian elimination solvers.",
+            "Implemented grayscale conversion, Gaussian blurring, morphological operations (dilation/erosion), gradient-based corner detection, connected-component labeling, and homography matrix transformations. Validated mathematical accuracy in C++ using a GoogleTest suite covering matrix multiplication, linear solving, and convolution."
+        ],
+        "result": [
+            "Achieved drastic performance gains across iterations: raw Python took ~15 minutes per image, Numba reduced projective transformation to 12 seconds and thresholding to 1 minute, and the C++ implementation brought total execution time down to under 10 seconds.",
+            "Critique: Without SIMD vectorization or GPU offloading, high-resolution images still incur noticeable CPU latency, and uneven lighting shadows can degrade global thresholding accuracy."
+        ]
     },
     {
         "id": 1,
@@ -15,16 +26,39 @@
         "url": "https://github.com/TooLoss/entropix",
         "stacks": ["C++"],
         "tags": ["Algorithms & Simulation", "Systems & Low-Level"],
-        "images": ["showcase/entropix1.webp"]
+        "images": ["/showcase/entropix1.webp"],
+        "why": [
+            "Inspired by childhood memories of playing falling-sand sandbox games, I built Entropix out of a pure passion for C++ to practice clean Object-Oriented Programming and learn hardware-accelerated 2D graphics with SDL.",
+            "The core appeal was tackling a deceptively simple design challenge: basic per-cell rules are easy to imagine, but making interactions feel responsive, consistent, and bug-free at scale requires careful engineering."
+        ],
+        "how": [
+            "Architected a 2D grid simulation loop in C++ using OOP principles to model distinct particle behaviors (falling, flowing, stacking) and update cells per tick based on localized neighborhood rules, rendered in real time via SDL.",
+            "Focused on deterministic update orders and clean memory layouts to prevent directional bias and simulation artifacts across frames."
+        ],
+        "result": [
+            "Delivered a responsive, interactive particle sandbox capable of simulating thousands of interacting elements smoothly in real time.",
+            "Critique: The simulation currently runs single-threaded without formal performance benchmarks or automated unit tests; adding multithreaded chunk updates and a test suite is the next step to scale world size."
+        ]
     },
     {
         "id": 2,
         "name": "teletype-ui",
         "shortdesc": "A classic computer-science-inspired UI component library designed for developer portfolios, technical showcases, and minimalist web applications.",
         "url": "https://github.com/TooLoss/teletype-ui",
+        "demo": "https://teletype.bilele.tech/",
         "stacks": ["Svelte", "TypeScript"],
         "tags": ["Software Engineering"],
-        "images": ["showcase/teletype-ui1.webp"]
+        "images": ["/showcase/teletype-ui1.webp"],
+        "why": [
+            "Built to bridge my background in graphic design with modern frontend engineering, creating a cohesive, terminal-inspired design system published on npm for technical portfolios and minimalist developer tools."
+        ],
+        "how": [
+            "Architected reusable, strictly typed Svelte components in TypeScript, packaged and distributed via npm alongside a live interactive documentation showcase.",
+            "Focused on modular CSS architecture, zero-bloat dependencies, and clean component APIs for effortless integration."
+        ],
+        "result": [
+            "Published a lightweight, distinct UI library actively powering technical showcases with a sharp, nostalgic engineering aesthetic."
+        ]
     },
     {
         "id": 3,
@@ -33,7 +67,18 @@
         "url": "https://github.com/TooLoss/gravity-bot/",
         "stacks": ["Java"],
         "tags": ["Software Engineering", "Algorithms & Simulation"],
-        "images": ["showcase/gravity-bot1.webp"]
+        "images": ["/showcase/gravity-bot1.webp"],
+        "why": [
+            "Developed as a large-scale collaborative software engineering project at ENSEEIHT to practice Agile/Scrum workflows, clean object-oriented architecture, and Newtonian orbital mechanics."
+        ],
+        "how": [
+            "Designed the core MVC architecture of the game engine (Actor, Obstacle, and Physics abstractions), providing a clean API that allowed teammates to independently implement custom obstacle types and Java Swing UI views.",
+            "Collaborated with the map-editor sub-team to design the Factory pattern for serializing, loading, and instantiating custom levels across Agile sprints."
+        ],
+        "result": [
+            "Delivered a playable, feature-complete turn-based orbital strategy game on schedule, successfully decoupling core simulation logic from rendering across 9 contributors.",
+            "Critique: Early iterations required careful refactoring to enforce strict separation between physics state updates and Swing rendering callbacks, and automated unit test coverage remained limited."
+        ]
     },
     {
         "id": 4,
@@ -42,16 +87,39 @@
         "url": "https://github.com/TooLoss/minishell/",
         "stacks": ["C"],
         "tags": ["Systems & Low-Level", "Software Engineering"],
-        "images": ["showcase/minishell1.webp"]
+        "images": ["/showcase/minishell1.webp"],
+        "why": [
+            "Built during my Systems & Architecture coursework at ENSEEIHT to master how Unix-like operating systems manage processes, file descriptors, and inter-process communication under the hood."
+        ],
+        "how": [
+            "Programmed in pure C using POSIX system calls (`fork`, `execvp`, `waitpid`, `pipe`, `dup2`, `sigaction`) to implement command parsing, background execution (`&`), I/O redirections (`<`, `>`), and multi-stage pipelines (`|`).",
+            "Implemented custom signal handling (`SIGINT`, `SIGTSTP`) and process group management to cleanly control foreground and background jobs."
+        ],
+        "result": [
+            "Achieved a stable UNIX shell capable of executing concurrent background jobs and complex pipelines without zombie processes or file descriptor leaks.",
+            "Critique: Does not yet implement interactive line editing (termios raw mode), command history navigation, or wildcard globbing (`*`)."
+        ]
     },
     {
         "id": 5,
         "name": "La Frappe",
         "shortdesc": "Svelte application designed to centralize, organize and share past exam papers. Custom database.",
         "url": "https://git.inpt.fr/inp-net/lafrappe",
+        "demo": "https://frappe.inpt.fr",
         "stacks": ["Svelte", "TypeScript"],
-        "tags": ["Full Stack"],
-        "images": ["showcase/la-frappe1.webp"]
+        "tags": ["Full Stack", "Systems & Low-Level"],
+        "images": ["/showcase/la-frappe1.webp"],
+        "why": [
+            "Initiated within net7 at ENSEEIHT to decouple the student past-exam archive from legacy infrastructure, making exam papers browsable both via a modern web UI and directly as a standard Unix filesystem."
+        ],
+        "how": [
+            "Co-designed the architecture and single-handedly built the Svelte/TypeScript application using net7's Azucar-UI library, LDAP group authorization, and path-traversal security guards (`securePath`).",
+            "Engineered a custom filesystem-based database combining a flat course repository, dynamically generated symlink trees for shared multi-track courses (UEs), strict filename regex conventions, and Linux extended attributes (`fs-xattr`) for file metadata."
+        ],
+        "result": [
+            "Deployed in production for INP-Toulouse (4000+ students), reaching peaks of 400+ active users during exam periods and centralizing revision materials across engineering tracks.",
+            "Critique: Operating without a traditional SQL/ORM layer meant building custom schema migration scripts manually, and linking supplementary resources to PDFs required rigid filename-matching conventions."
+        ]
     },
     {
         "id": 6,
@@ -60,6 +128,16 @@
         "url": "https://git.inpt.fr/net7/stage-26-27/defis-integration-2026-2027",
         "stacks": ["Svelte", "TypeScript"],
         "tags": ["Full Stack", "Software Engineering"],
-        "images": ["showcase/defis1.webp"]
+        "images": ["/showcase/defis1.webp"],
+        "why": [
+            "Built in a 3-person team during my first-year engineering internship at net7 to gamify and streamline student integration week at ENSEEIHT through real-time team challenges."
+        ],
+        "how": [
+            "Focused on frontend architecture, reusable component abstractions (such as paginated challenge lists), and data-serving optimization using Svelte, TypeScript, and Prisma ORM.",
+            "Integrated student authentication via Authentik OAuth and deployed the service on net7's production Kubernetes cluster managed via GitOps (FluxCD)."
+        ],
+        "result": [
+            "Handled peaks of 400+ concurrent active students smoothly in production during integration week with zero downtime."
+        ]
     }
 ]

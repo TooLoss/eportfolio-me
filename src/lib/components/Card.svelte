@@ -1,7 +1,7 @@
 <script lang="ts">
     import { locale, t } from '#lib/i18n.ts';
     import { Frame, Flex, Button, Badge } from 'teletype-ui';
-    import { SquareArrowOutUpRight } from '@lucide/svelte';
+    import { SquareArrowUpRightExit } from '@lucide/svelte';
 
     interface Stack {
         text: string;
@@ -43,7 +43,7 @@
             <span class="muted">{description}</span>
             <Flex direction="column" justify="flex-end" gap="s4" style="margin-top: auto; padding-top: 1rem;">
                 {#if url}
-                    <Button icon={SquareArrowOutUpRight} variant="secondary" href={url} target="_blank">Repository</Button>
+                    <Button icon={SquareArrowUpRightExit} variant="secondary" href={url} target="_blank">Repository</Button>
                 {/if}
                 <Button {href} variant="default">{t('seemore', $locale)}</Button>
             </Flex>

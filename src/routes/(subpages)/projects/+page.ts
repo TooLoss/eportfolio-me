@@ -9,11 +9,11 @@ export const load: PageLoad = async ({ fetch }) => {
     
     const data = await response.json();
 
-    const projects : Project[] = data.map(({ id, name, shortdesc, images, tags, stacks, url }: any) => ({
+    const projects: Project[] = data.map(({ id, name, shortdesc, images, tags, stacks, url }: any) => ({
         id,
         name,
         description: shortdesc,
-        src: images?.[0],
+        src: images ?? [],
         tags,
         stacks,
         url

@@ -1,14 +1,12 @@
+import fs from 'node:fs';
 import type { Project } from '#lib/types/types.ts';
 import type { PageLoad, EntryGenerator } from './$types';
 
 export const prerender = true;
 
-const modules = import.meta.glob<{ default: Project[] }>('/static/data/projects.json', {
-    eager: true
-});
-
 export const entries: EntryGenerator = () => {
-    const projects = modules['/static/data/projects.json']?.default ?? [];
+    const raw = fs.readFileSync('static/data/projects.json', 'utf-8');
+    const projects: { id: number }[] = JSON.parse(raw);
 
     return projects.map((p) => ({
         id: p.id.toString()
@@ -17,11 +15,30 @@ export const entries: EntryGenerator = () => {
 
 export const load: PageLoad = async ({ params, fetch }) => {
     const res = await fetch('/data/projects.json');
-    const projects: Project[] = res.ok ? await res.json() : [];
+    if (!res.ok) {
+        return { project: null, projects: [] };
+    }
 
-    const project = projects.find((p) => p.id.toString() === params.id);
+    const rawData = await res.json();
+
+    const projects: Project[] = rawData.map(({ id, name, shortdesc, images, tags, stacks, url, why, how, result, demo }: any) => ({
+        id,
+        name,
+        description: shortdesc,
+        src: images ?? [],
+        tags,
+        stacks,
+        url,
+        why,
+        how,
+        result,
+        demo
+    }));
+
+    const project = projects.find((p) => p.id.toString() === params.id) ?? null;
 
     return {
-        project: project ?? null
+        project,
+        projects
     };
 };

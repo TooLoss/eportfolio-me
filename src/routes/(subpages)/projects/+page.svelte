@@ -90,7 +90,7 @@
             <Card 
                 name={project.name} 
                 description={project.description} 
-                src={project.src} 
+                src={project.src?.[0]}
                 stacks={project.stacks} 
                 href={`/projects/o/${project.id}`} 
                 url={project.url}
