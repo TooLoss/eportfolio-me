@@ -107,7 +107,7 @@
             animate:flip={{ duration: 200 }}
             onclick={() => handleInternalClick(originalIndex)}
         >
-            <Badge variant={isActive ? undefined : "outline"}>
+            <Badge reactive variant={isActive ? undefined : "outline"}>
                 {name}
             </Badge>
         </button>

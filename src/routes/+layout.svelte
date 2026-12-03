@@ -12,6 +12,12 @@
     } from 'teletype-ui';
 
 	let { children }: LayoutProps = $props();
+
+    import { setLucideProps } from '@lucide/svelte/context';
+
+    setLucideProps({
+        color: 'var(--bg-app)'
+    });
 </script>
 
 <svelte:head>

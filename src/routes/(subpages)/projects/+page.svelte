@@ -1,7 +1,7 @@
 <script lang="ts">
     import type { PageData } from './$types';
     import type { Project } from '#lib/types/types.ts';
-    import { Flex, Stack, Button, Badge, Scroll } from 'teletype-ui';
+    import { Flex, Stack, Button } from 'teletype-ui';
     import { locale, t } from '#lib/i18n.ts';
     import { ArrowRight, ArrowLeft } from '@lucide/svelte';
     import Card from '#lib/components/Card.svelte';
@@ -9,9 +9,10 @@
 
     let { data }: { data: PageData } = $props();
 
-    const projects : Project[] = $derived(data.projects);
+    const projects: Project[] = $derived(data.projects);
 
-    const filters: string[] = $derived(
+    // Filters
+    const tagEntries = $derived(
         Object.entries(
             projects
                 .flatMap((project) => project.tags ?? [])
@@ -19,16 +20,41 @@
                     acc[tag] = (acc[tag] || 0) + 1;
                     return acc;
                 }, {})
-        ).map(([tag, count]) => `${tag} (${count})`)
+        )
+    );
+
+    const filters: string[] = $derived(
+        tagEntries.map(([tag, count]) => `${tag} (${count})`)
+    );
+
+    let filterIndexes: number[] = $state([]);
+
+    const selectedTags = $derived(
+        filterIndexes
+            .map((index) => tagEntries[index]?.[0])
+            .filter((tag): tag is string => Boolean(tag))
+    );
+
+    const filteredProjects = $derived(
+        selectedTags.length === 0
+            ? projects
+            : projects.filter((project) =>
+                  selectedTags.some((tag) => project.tags?.includes(tag))
+              )
     );
 
     // Pagination
     let currentPage = $state(1);
     const pageSize = 6;
 
-    let totalPages = $derived(Math.ceil(projects.length / pageSize));
+    $effect(() => {
+        filterIndexes.length;
+        currentPage = 1;
+    });
+
+    let totalPages = $derived(Math.max(1, Math.ceil(filteredProjects.length / pageSize)));
     let paginatedProjects = $derived(
-        projects.slice((currentPage - 1) * pageSize, currentPage * pageSize)
+        filteredProjects.slice((currentPage - 1) * pageSize, currentPage * pageSize)
     );
 
     function nextPage() {
@@ -56,7 +82,7 @@
                 <small>Page {currentPage} of {totalPages}</small>
             {/if}
         </Flex>
-        <Filter {filters} />
+        <Filter {filters} bind:activeIndexes={filterIndexes} />
     </Stack>
 
     <Flex>
