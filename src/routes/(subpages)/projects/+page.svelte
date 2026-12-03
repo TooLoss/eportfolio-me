@@ -1,6 +1,6 @@
 <script lang="ts">
     import { Flex, Stack, Button } from 'teletype-ui';
-    import { locale, t } from '$lib/i18n';
+    import { locale, t } from '#lib/i18n.ts';
     import { ArrowRight, ArrowLeft } from '@lucide/svelte';
     import Card from '#lib/components/Card.svelte';
     import type { PageData } from './$types';
