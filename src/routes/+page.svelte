@@ -123,6 +123,8 @@
     </Stack>
 </Stack>
 
+<!-- PROJECTS -->
+
 <Stack id="Projets">
     <h2 use:typewriter={{ duration: 1000, inViewOptions: { threshold: 0.5 } }}>
         {t('sections.projects', $locale)}
@@ -135,16 +137,18 @@
                 stacks={["Svelte", "TypeScript"]}
                 src="showcase/teletype-ui1.webp"
                 description="A classic computer-science-inspired UI component library designed for developer portfolios, technical showcases, and minimalist web applications." 
+                href="/projects"
             />
             <Card
                 name="Entropix"
                 stacks={["C++"]}
                 src="showcase/entropix1.webp"
                 description="Entropix is a 2D grid-based particle simulation game developed in C++."
+                href="/projects"
             />
             <Frame style="flex-grow: 1;">
                 <Flex direction="column" justify="center" style="flex-grow: 1; height: 100%;">
-                    <span><b>{t('seeprojectsdesc', $locale)}</b></span>
+                    <span style="font-family: 'Space Mono'; font-size: 1.5 rem"><b>{t('seeprojectsdesc', $locale)}</b></span>
                     <Button href="/projects" icon={ArrowRight}>
                         {t('seeprojects', $locale)}
                     </Button>

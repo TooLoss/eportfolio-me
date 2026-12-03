@@ -1,4 +1,5 @@
 import type { PageLoad } from './$types';
+import type { Project } from '#lib/types/types.ts';
 
 export const load: PageLoad = async ({ fetch }) => {
     const response = await fetch('/data/projects.json');
@@ -8,11 +9,12 @@ export const load: PageLoad = async ({ fetch }) => {
     
     const data = await response.json();
 
-    const projects = data.map(({ id, name, shortdesc, images, stacks, url }: any) => ({
+    const projects: Project[] = data.map(({ id, name, shortdesc, images, tags, stacks, url }: any) => ({
         id,
         name,
         description: shortdesc,
-        src: images?.[0],
+        src: images ?? [],
+        tags,
         stacks,
         url
     }));
