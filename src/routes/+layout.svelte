@@ -1,16 +1,14 @@
 <script lang="ts">
 	import favicon from '#lib/assets/favicon.svg';
-    import { locale, t } from '$lib/i18n.js';
+    import { locale  } from '#lib/i18n.ts';
 	import type { LayoutProps } from './$types';
-    import { Earth } from '@lucide/svelte';
 
     import 'teletype-ui/tokens.css';
     import 'teletype-ui/base.css';
 
     import {
         Button,
-        Stack,
-        Flex
+        Stack
     } from 'teletype-ui';
 
 	let { children }: LayoutProps = $props();

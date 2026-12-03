@@ -1,6 +1,6 @@
 <script lang="ts">
-    import { locale, t, type Locale } from '$lib/i18n';
-    import { Button, Flex, Stack } from 'teletype-ui';
+    import { locale, t } from '#lib/i18n.ts';
+    import { Button } from 'teletype-ui';
     import type { LayoutProps } from './$types';
     import { ArrowLeft } from '@lucide/svelte'
     import { goto } from '$app/navigation';

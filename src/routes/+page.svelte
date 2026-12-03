@@ -1,6 +1,6 @@
 <script lang="ts">
     import { ArrowRight } from '@lucide/svelte';
-    import { locale, t, type Locale } from '$lib/i18n';
+    import { locale, t, type Locale } from '#lib/i18n.ts';
     import type { LayoutData } from './$types';
     import type { PageData } from './$types';
 
@@ -67,19 +67,21 @@
     <Stack gap="s2">
         <Flex direction="row" align="center" justify="space-between" style="flex-wrap: wrap-reverse; width: 100%;">
             <Stack style="width: auto; margin: 0;" paddingHorizontal="zero" paddingVertical="zero">
-                {#key $locale}
-                    <h2 use:hackreveal={{ duration: 1500, inViewOptions: { threshold: 0.5 } }}>
-                        {t('hero.greeting', $locale)}
-                    </h2>
-                {/key}
-                <Flex>
-                    {#each socials as s}
-                        <Social {...s} />
-                    {/each}
-                </Flex>
-                <Stack gap="s5" paddingVertical="zero">
+                <Stack gap="s4" paddingHorizontal="zero" paddingVertical="zero">
+                    {#key $locale}
+                        <h2 use:hackreveal={{ duration: 1500, inViewOptions: { threshold: 0.5 } }}>
+                            {t('hero.greeting', $locale)}
+                        </h2>
+                    {/key}
+                    <Flex>
+                        {#each socials as s}
+                            <Social {...s} />
+                        {/each}
+                    </Flex>
+                </Stack>
+                <Stack gap="s4" paddingVertical="zero">
                     <span>{t('hero.status', $locale)}</span>
-                    <a href="https://www.enseeiht.fr/fr/index.html" target="_blank" style="text-decoration: none;">ENSEEIHT</a>
+                    <span style="text-transform: uppercase;">{t('a', $locale)} <a href="https://www.enseeiht.fr/fr/index.html" target="_blank" style="font-weight: bold;">ENSEEIHT</a></span>
                     <span>{t('hero.location', $locale)}</span>
                 </Stack>
             </Stack>
@@ -87,7 +89,7 @@
             <img class="header-logo" src="/logo-bilele.webp" alt="logo" />
         </Flex>
         <p>
-            {t('hero.bio', $locale)}
+            {@html t('hero.bio', $locale)}
         </p>
         <Flex>
             <!-- resume -->

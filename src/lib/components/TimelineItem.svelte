@@ -1,6 +1,6 @@
 <script lang="ts">
     import { SquareArrowOutUpRight, ArrowRight } from '@lucide/svelte';
-    import { t, type Locale } from '$lib/i18n';
+    import { t, type Locale } from '#lib/i18n.ts';
     import { Flex, Stack, Button, Timeline } from 'teletype-ui';
 
     interface Props {

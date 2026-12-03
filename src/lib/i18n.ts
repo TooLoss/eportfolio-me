@@ -5,9 +5,9 @@ const translations = {
     fr: {
         hero: {
             greeting: "Salut ! C'est Bilèle El Haddadi 👋",
-            status: "ÉLÈVE INGÉNIEUR LOGICIEL · 2ÈME ANNÉE",
+            status: "ÉTUDIANT INGÉNIEUR LOGICIEL · 2ÈME ANNÉE",
             location: "TOULOUSE · FRANCE 🇫🇷",
-            bio: "J'aime écrire du code et créer de l'art numérique. Cela me permet de donner une forme concrète à mes idées. Quand je code, je me concentre sur la résolution de problèmes spécifiques et la création d'outils qui simplifient les tâches quotidiennes. Le meilleur, c'est de voir que d'autres trouvent mon travail utile ou inspirant. Cela rend la démarche encore plus riche de sens.",
+            bio: "<p>Actuellement étudiant en 2ème année en sciences du numérique à l'ENSEEIHT, je suis féru d'informatique. Mon objectif est de devenir ingénieur logiciel, un métier qui me permettra de concevoir des architectures techniques robustes et de résoudre des problèmes complexes au quotidien.</p><p> Par curiosité, j'aime également explorer l'art numérique et la modélisation 3D. Que ce soit à travers une création visuelle ou un outil pensé pour simplifier les tâches de tous les jours, j'apprécie particulièrement de rendre mon travail accessible aux autres. Voir que mes projets sont utiles ou inspirants est ce qui donne tout son sens à ma démarche.</p>",
             resume: "Voir le CV"
         },
         sections: {
@@ -44,20 +44,21 @@ const translations = {
             volunteering: {
                 cdi: "<p>J'ai participé aux deux éditions du <a href='capitoledulibre.org'>Capitole du Libre</a>. En tant que bénévoles, nous aidons à installer et à maintenir le bon déroulement de l'événement. De nombreux acteurs du logiciel libre y tiennent des conférences.</p><p>Plus particulièrement, avec l'association <a href='https://net7.dev/'>net7</a>, nous tenons un stand d'Install Party. Nous y promouvons le logiciel libre, installons des distributions Linux pour le public et effectuons des réparations électroniques.</p>",
                 thcon: "Participation à l'organisation de la THcon en tant que bénévole. Participation aux conférences, ateliers techniques et échanges avec des professionnels du secteur.",
-                swerc: "Première participation prochaine à cette prestigieuse compétition de programmation algorithmique (SWERC), représentant l'école dans la résolution de problèmes complexes sous contrainte de temps."
+                swerc: "PremièTUDIANT re participation prochaine à cette prestigieuse compétition de programmation algorithmique (SWERC), représentant l'école dans la résolution de problèmes complexes sous contrainte de temps."
             }
         },
         seeprojects: "Voir les projets",
         seeprojectsdesc: "Voir plus de projets.",
         seemore: "Voir plus",
-        back: "Retour"
+        back: "Retour",
+        a: "à"
     },
     en: {
         hero: {
             greeting: "Hi! This is Bilèle El Haddadi 👋",
             status: "SOFTWARE ENGINEER STUDENT · SECOND YEAR",
             location: "TOULOUSE · FRANCE 🇫🇷",
-            bio: "I enjoy writing code and creating digital art. It lets me shape ideas into something concrete. When I code, I focus on solving specific problems and building tools that simplify daily tasks. The best part is seeing others find my work useful or inspiring. That makes it even more meaningful.",
+            bio: "<p>Currently a second-year Digital Sciences student at ENSEEIHT, I am deeply passionate about computer science. My goal is to become a software engineer, a career that will allow me to design robust technical architectures and solve complex problems on a daily basis.</p><p>Driven by curiosity, I also enjoy exploring digital art and 3D modeling. Whether through a visual creation or a tool designed to simplify everyday tasks, I particularly enjoy making my work accessible to others. Seeing that my projects are useful or inspiring is what gives my work its true meaning.</p>",
             resume: "See resume"
         },
         sections: {
@@ -100,7 +101,8 @@ const translations = {
         seeprojects: "View projects",
         seeprojectsdesc: "See all my projects.",
         seemore: "See more",
-        back: "Back"
+        back: "Back",
+        a: "at"
     },
 } as const;
 
