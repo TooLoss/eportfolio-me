@@ -137,12 +137,14 @@
                 stacks={["Svelte", "TypeScript"]}
                 src="showcase/teletype-ui1.webp"
                 description="A classic computer-science-inspired UI component library designed for developer portfolios, technical showcases, and minimalist web applications." 
+                href="/projects"
             />
             <Card
                 name="Entropix"
                 stacks={["C++"]}
                 src="showcase/entropix1.webp"
                 description="Entropix is a 2D grid-based particle simulation game developed in C++."
+                href="/projects"
             />
             <Frame style="flex-grow: 1;">
                 <Flex direction="column" justify="center" style="flex-grow: 1; height: 100%;">

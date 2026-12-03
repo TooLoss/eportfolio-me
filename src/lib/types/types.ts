@@ -5,5 +5,5 @@ export type Project = {
     src?: string,
     tags?: string[],
     stacks?: string[],
-    url?: string[]
+    url?: string
 }

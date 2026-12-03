@@ -23,7 +23,7 @@
         "shortdesc": "A classic computer-science-inspired UI component library designed for developer portfolios, technical showcases, and minimalist web applications.",
         "url": "https://github.com/TooLoss/teletype-ui",
         "stacks": ["Svelte", "TypeScript"],
-        "tags": ["UI/UX & Frontend", "Software Engineering"],
+        "tags": ["Software Engineering"],
         "images": ["showcase/teletype-ui1.webp"]
     },
     {
@@ -50,7 +50,7 @@
         "shortdesc": "Svelte application designed to centralize, organize and share past exam papers. Custom database.",
         "url": "https://git.inpt.fr/inp-net/lafrappe",
         "stacks": ["Svelte", "TypeScript"],
-        "tags": ["Full Stack", "UI/UX & Frontend"],
+        "tags": ["Full Stack"],
         "images": ["showcase/la-frappe1.webp"]
     },
     {

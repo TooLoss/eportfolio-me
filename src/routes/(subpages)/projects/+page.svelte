@@ -92,7 +92,7 @@
                 description={project.description} 
                 src={project.src} 
                 stacks={project.stacks} 
-                href={`/projects/s/${project.id}`} 
+                href={`/projects/o/${project.id}`} 
                 url={project.url}
             />
         {/each}
