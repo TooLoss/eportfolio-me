@@ -1,14 +1,26 @@
 <script lang="ts">
-    import { Flex, Stack, Button } from 'teletype-ui';
+    import type { PageData } from './$types';
+    import type { Project } from '#lib/types/types.ts';
+    import { Flex, Stack, Button, Badge, Scroll } from 'teletype-ui';
     import { locale, t } from '#lib/i18n.ts';
     import { ArrowRight, ArrowLeft } from '@lucide/svelte';
     import Card from '#lib/components/Card.svelte';
-    import type { PageData } from './$types';
+    import Filter from '#lib/components/Filter.svelte';
 
     let { data }: { data: PageData } = $props();
 
-    // Directly derive state from page data
-    let projects = $derived(data.projects);
+    const projects : Project[] = $derived(data.projects);
+
+    const filters: string[] = $derived(
+        Object.entries(
+            projects
+                .flatMap((project) => project.tags ?? [])
+                .reduce<Record<string, number>>((acc, tag) => {
+                    acc[tag] = (acc[tag] || 0) + 1;
+                    return acc;
+                }, {})
+        ).map(([tag, count]) => `${tag} (${count})`)
+    );
 
     // Pagination
     let currentPage = $state(1);
@@ -37,12 +49,15 @@
 </svelte:head>
 
 <Stack>
-    <Flex justify="space-between" align="center">
-        <h2>{t('sections.projects', $locale)}</h2>
-        {#if totalPages > 1}
-            <small>Page {currentPage} of {totalPages}</small>
-        {/if}
-    </Flex>
+    <Stack paddingHorizontal="zero">
+        <Flex justify="space-between" align="center">
+            <h2>{t('sections.projects', $locale)}</h2>
+            {#if totalPages > 1}
+                <small>Page {currentPage} of {totalPages}</small>
+            {/if}
+        </Flex>
+        <Filter {filters} />
+    </Stack>
 
     <Flex>
         {#each paginatedProjects as project (project.id)}

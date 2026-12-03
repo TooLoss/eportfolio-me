@@ -123,6 +123,8 @@
     </Stack>
 </Stack>
 
+<!-- PROJECTS -->
+
 <Stack id="Projets">
     <h2 use:typewriter={{ duration: 1000, inViewOptions: { threshold: 0.5 } }}>
         {t('sections.projects', $locale)}
@@ -144,7 +146,7 @@
             />
             <Frame style="flex-grow: 1;">
                 <Flex direction="column" justify="center" style="flex-grow: 1; height: 100%;">
-                    <span><b>{t('seeprojectsdesc', $locale)}</b></span>
+                    <span style="font-family: 'Space Mono'; font-size: 1.5 rem"><b>{t('seeprojectsdesc', $locale)}</b></span>
                     <Button href="/projects" icon={ArrowRight}>
                         {t('seeprojects', $locale)}
                     </Button>
