@@ -51,6 +51,13 @@ const translations = {
             title: "Cours à l'ENSEEIHT",
             description: "L'ENSEEIHT est une grande école d'ingénieurs publique située à Toulouse (Toulouse INP), reconnue pour l'excellence de ses enseignements dans les sciences du numérique, de l'énergie et de l'environnement. Après une classe préparatoire publique, c'est au sein de cette école en spécialité L2 que j'ai approfondi mes compétences techniques. Cette page rassemble les cours, projets et notions clés que j'y ai acquis."
         },
+        mobility: {
+            description: "<p>Ayant la double nationalité, je suis dispensé de la mobilité internationale obligatoire, ce qui me permet de m'investir pleinement dans les cours, les événements et la vie associative de l'ENSEEIHT.</p><p>J'ai néanmoins beaucoup voyagé—notamment en Espagne (où j'ai participé au concours SWERC), au Maroc, en Allemagne, en Angleterre et en Belgique. Naturellement sociable et ouvert aux autres cultures, je m'adapte facilement et mets cette énergie au service de mes engagements bénévoles.</p>",
+        },
+        announcement: {
+            title: "🌟 Actuellement ouvert aux opportunités",
+            description: "À la recherche d'un stage de 8 à 12 semaines dès juin 2027 pour ma deuxième année à l'ENSEEIHT, avec la possibilité de poursuivre ma troisième année en alternance."
+        },
         seeprojects: "Voir les projets",
         seeprojectsdesc: "Voir plus de projets.",
         seemore: "Voir plus",
@@ -105,6 +112,13 @@ const translations = {
         courses: {
             title: "Coursework at ENSEEIHT",
             description: "ENSEEIHT is a public French Grande École of engineering located in Toulouse (Toulouse INP), renowned for its academic excellence in digital sciences, energy, and environmental engineering. After completing a public preparatory class (CPGE), I deepened my technical skills there within the L2 track. This page highlights the core courses, projects, and key concepts I acquired during my studies."
+        },
+        mobility: {
+            description: "<p>Holding dual nationality exempts me from the mandatory international exchange, allowing me to stay fully invested in ENSEEIHT's coursework, events, and associative life, especially my volunteering commitments.</p><p>That said, I have traveled extensively across Spain (including competing in SWERC), Morocco, Germany, England, &hellip;. Naturally sociable and open-minded, I connect easily with people from any cultural background.</p>",
+        },
+        announcement: {
+            title: "🌟 I'm currently open to work",
+            description: "As part of my second year at ENSEEIHT, I am looking for an 8 to 12-week software engineering internship starting in June 2027. I am also open to continuing into my third year through a work-study program (apprenticeship / alternance)."
         },
         seeprojects: "View projects",
         seeprojectsdesc: "See all my projects.",
