@@ -1,0 +1,61 @@
+[
+  {
+    "category": "Génie Logiciel & Paradigmes de Programmation",
+    "skills": [
+      "Technologie Objet (POO)",
+      "Génie du Logiciel et des Systèmes",
+      "Modélisation",
+      "Méthodes Agiles / Scrum",
+      "Programmation Impérative",
+      "Programmation Fonctionnelle",
+      "Programmation Déclarative",
+      "Programmation Avancée",
+      "Méthodes Formelles",
+      "Vérification par Analyse Statique",
+      "Systèmes de Transitions",
+      "Tests Unitaires (GoogleTest)"
+    ]
+  },
+  {
+    "category": "Systèmes, Concurrence & Réseaux",
+    "skills": [
+      "Architecture Système",
+      "Programmation Système UNIX / POSIX",
+      "Gestion de la mémoire",
+      "Systèmes Concurrents et Communicants",
+      "Intergiciels (Middleware)",
+      "Données Réparties",
+      "Parallélisme (OpenMP)",
+      "Réseaux",
+      "Applications Web (Full-Stack, Svelte, TypeScript)",
+      "Bases de Données & ORM (Prisma)"
+    ]
+  },
+  {
+    "category": "Fondamentaux Informatiques & Algorithmique",
+    "skills": [
+      "Sémantique et Traduction des Langages",
+      "Théorie des Automates et des Langages",
+      "Calculabilité et Complexité",
+      "Théorie des Graphes",
+      "Optimisation",
+      "Recherche Opérationnelle",
+      "Calcul Scientifique / Algèbre Linéaire",
+      "Apprentissage Profond (Deep Learning)",
+      "Computer Graphics (SDL)"
+    ]
+  },
+  {
+    "category": "DevOps, Infrastructure & Pratique Associative (net7)",
+    "skills": [
+      "Kubernetes (K8s)",
+      "GitOps (FluxCD)",
+      "Virtualisation / Conteneurisation",
+      "CI/CD",
+      "Git",
+      "Administration Système Linux (SysAdmin)",
+      "Authentification & Sécurité (LDAP, OAuth / Authentik)",
+      "Monitoring & Haute Disponibilité"
+    ]
+  }
+]

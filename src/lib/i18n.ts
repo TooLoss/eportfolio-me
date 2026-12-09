@@ -47,6 +47,10 @@ const translations = {
                 swerc: "PremièTUDIANT re participation prochaine à cette prestigieuse compétition de programmation algorithmique (SWERC), représentant l'école dans la résolution de problèmes complexes sous contrainte de temps."
             }
         },
+        courses: {
+            title: "Cours à l'ENSEEIHT",
+            description: "L'ENSEEIHT est une grande école d'ingénieurs publique située à Toulouse (Toulouse INP), reconnue pour l'excellence de ses enseignements dans les sciences du numérique, de l'énergie et de l'environnement. Après une classe préparatoire publique, c'est au sein de cette école en spécialité L2 que j'ai approfondi mes compétences techniques. Cette page rassemble les cours, projets et notions clés que j'y ai acquis."
+        },
         seeprojects: "Voir les projets",
         seeprojectsdesc: "Voir plus de projets.",
         seemore: "Voir plus",
@@ -97,6 +101,10 @@ const translations = {
                 thcon: "Volunteering in the organization of the THcon. Engagement within the cybersecurity community. Attending conferences, technical workshops, and networking with industry professionals.",
                 swerc: "Upcoming first-time participation in this prestigious competitive programming contest (SWERC), representing the school in solving complex algorithmic problems under tight time constraints."
             }
+        },
+        courses: {
+            title: "Coursework at ENSEEIHT",
+            description: "ENSEEIHT is a public French Grande École of engineering located in Toulouse (Toulouse INP), renowned for its academic excellence in digital sciences, energy, and environmental engineering. After completing a public preparatory class (CPGE), I deepened my technical skills there within the L2 track. This page highlights the core courses, projects, and key concepts I acquired during my studies."
         },
         seeprojects: "View projects",
         seeprojectsdesc: "See all my projects.",
