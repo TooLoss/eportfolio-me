@@ -103,7 +103,7 @@
     {
         "id": 5,
         "name": "La Frappe",
-        "shortdesc": "Svelte application designed to centralize, organize and share past exam papers. Custom database.",
+        "shortdesc": "Svelte application designed to centralize, organize and share past exam papers. Custom database, tests in CI/CD pipeline.",
         "url": "https://git.inpt.fr/inp-net/lafrappe",
         "demo": "https://frappe.inpt.fr",
         "stacks": ["Svelte", "TypeScript"],
@@ -114,10 +114,12 @@
         ],
         "how": [
             "Co-designed the architecture and single-handedly built the Svelte/TypeScript application using net7's Azucar-UI library, LDAP group authorization, and path-traversal security guards (`securePath`).",
-            "Engineered a custom filesystem-based database combining a flat course repository, dynamically generated symlink trees for shared multi-track courses (UEs), strict filename regex conventions, and Linux extended attributes (`fs-xattr`) for file metadata."
+            "Engineered a custom filesystem-based database combining a flat course repository, dynamically generated symlink trees for shared multi-track courses (UEs), strict filename regex conventions, and Linux extended attributes (`fs-xattr`) for file metadata.",
+            "Built a CI/CD pipeline enforcing automated Svelte tests and linting to preserve the structural integrity and coherence of the filesystem database."
         ],
         "result": [
             "Deployed in production for INP-Toulouse (4000+ students), reaching peaks of 400+ active users during exam periods and centralizing revision materials across engineering tracks.",
+            "The CI/CD pipeline enables the team to keep the service in a deployable state at all times.",
             "Critique: Operating without a traditional SQL/ORM layer meant building custom schema migration scripts manually, and linking supplementary resources to PDFs required rigid filename-matching conventions."
         ]
     },
