@@ -91,6 +91,17 @@
         <p>
             {@html t('hero.bio', $locale)}
         </p>
+        <Frame>
+            <Stack paddingVertical="zero">
+                <h5><b>{@html t('announcement.title', $locale)}</b></h5>
+                <span><small>{@html t('announcement.description', $locale)}</small></span>
+                <Flex gap="s4">
+                    {#each socials as s}
+                    <Social {...s} size="1.2rem" />
+                    {/each}
+                </Flex>
+            </Stack>
+        </Frame>
         <Flex>
             <!-- resume -->
             <Button variant="default" target="_blank" href="/resume.pdf">{t('hero.resume', $locale)}</Button>
@@ -227,6 +238,7 @@
 
 <Stack>
     <h2>{t('sections.mobility', $locale)}</h2>
+    <p>{@html t('mobility.description', $locale)}</p>
 </Stack>
 
 <Color>

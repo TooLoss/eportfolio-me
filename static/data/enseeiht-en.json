@@ -1,0 +1,61 @@
+[
+  {
+    "category": "Software Engineering & Programming Paradigms",
+    "skills": [
+      "Object-Oriented Programming (OOP)",
+      "Software & Systems Engineering",
+      "Software Modeling",
+      "Agile / Scrum Methodologies",
+      "Imperative Programming",
+      "Functional Programming",
+      "Declarative Programming",
+      "Advanced Programming",
+      "Formal Methods",
+      "Static Analysis Verification",
+      "Transition Systems",
+      "Unit Testing (GoogleTest)"
+    ]
+  },
+  {
+    "category": "Systems, Concurrency & Networking",
+    "skills": [
+      "Systems Architecture",
+      "UNIX / POSIX Systems Programming",
+      "Memory Management",
+      "Concurrent & Communicating Systems",
+      "Middleware",
+      "Distributed Data",
+      "Parallelism (OpenMP)",
+      "Computer Networks",
+      "Full-Stack Web Applications (Svelte, TypeScript)",
+      "Databases & ORMs (Prisma)"
+    ]
+  },
+  {
+    "category": "Computer Science Fundamentals & Algorithms",
+    "skills": [
+      "Language Semantics & Translation (Compilers)",
+      "Automata & Formal Language Theory",
+      "Computability & Complexity",
+      "Graph Theory",
+      "Mathematical Optimization",
+      "Operations Research",
+      "Scientific Computing / Linear Algebra",
+      "Deep Learning",
+      "Computer Graphics (SDL)"
+    ]
+  },
+  {
+    "category": "DevOps, Infrastructure & Student Association Experience (net7)",
+    "skills": [
+      "Kubernetes (K8s)",
+      "GitOps (FluxCD)",
+      "Virtualization & Containerization",
+      "CI/CD Pipelines",
+      "Git",
+      "Linux Systems Administration (SysAdmin)",
+      "Authentication & Security (LDAP, OAuth / Authentik)",
+      "Monitoring & High Availability"
+    ]
+  }
+]
