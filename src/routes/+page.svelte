@@ -1,5 +1,5 @@
 <script lang="ts">
-    import { ArrowRight } from '@lucide/svelte';
+    import { ArrowRight, SquareArrowUpRightExit } from '@lucide/svelte';
     import { locale, t, type Locale } from '#lib/i18n.ts';
     import type { LayoutData } from './$types';
     import type { PageData } from './$types';
@@ -100,12 +100,12 @@
                     <Social {...s} size="1.2rem" />
                     {/each}
                 </Flex>
+                <Flex>
+                    <!-- resume -->
+                    <Button variant="default" target="_blank" href="/cv-fr.pdf">{t('hero.resume', $locale)}</Button>
+                </Flex>
             </Stack>
         </Frame>
-        <Flex>
-            <!-- resume -->
-            <Button variant="default" target="_blank" href="/resume.pdf">{t('hero.resume', $locale)}</Button>
-        </Flex>
     </Stack>
 </Header>
 
@@ -117,6 +117,89 @@
         <TableOfContents depth={3} />
     </Stack>
 </Color>
+
+<Stack>
+    <h2 use:typewriter={{ duration: 1000, inViewOptions: { threshold: 0.5 } }}>
+        {t('sections.ppp', $locale) ?? 'Professional Project (PPP)'}
+    </h2>
+    <span class="muted">
+        Direct links to all required documents and sections for the ENSEEIHT PPP evaluation.
+    </span>
+
+    <Flex style="flex-wrap: wrap; gap: var(--size-s3);">
+        <!-- 1. Dossier de candidature -->
+        <Frame style="flex: 1 1 100%">
+            <Stack gap="s2" paddingVertical="zero">
+                <Stack gap="zero" paddingVertical="zero">
+                    <h4>Application File</h4>
+                    <span class="muted">Job ad, Cover Letter & CV (FR / EN)</span>
+                </Stack>
+                <Flex gap="s4" style="flex-wrap: wrap;">
+                    <Button variant="secondary" href="/ppp/cv-fr.pdf" target="_blank">CV (FR)</Button>
+                    <Button variant="secondary" href="/ppp/cv-en.pdf" target="_blank">CV (EN)</Button>
+                    <Button href="/ppp/cover-letter.pdf" target="_blank">Cover Letter</Button>
+                    <Button href="/ppp/job-ad.pdf" target="_blank">Job Ad</Button>
+                </Flex>
+            </Stack>
+        </Frame>
+
+        <Flex style="flex-wrap: wrap; gap: var(--size-s3); align-items: stretch; width: 100%;">
+            <!-- 2. Stages & LinkedIn -->
+            <Frame style="flex: 1 1 0; min-width: 280px;">
+                <Stack gap="s2" paddingVertical="zero">
+                    <Stack gap="zero" paddingVertical="zero">
+                        <h4>Career & Network</h4>
+                        <span class="muted">Internship reports & LinkedIn profile</span>
+                    </Stack>
+                    <Flex gap="s4" style="flex-wrap: wrap;">
+                        <Button href="/ppp/internship-report.pdf" target="_blank">Internship Report</Button>
+                        <Button href="https://www.linkedin.com/in/TON-LIEN" target="_blank" icon={SquareArrowUpRightExit}>LinkedIn</Button>
+                    </Flex>
+                </Stack>
+            </Frame>
+
+            <!-- 3. Pitch Vidéo & Slides -->
+            <Frame style="flex: 1 1 0; min-width: 280px;">
+                <Stack gap="s2" paddingVertical="zero">
+                    <Stack gap="zero" paddingVertical="zero">
+                        <h4>Pitch & Presentation</h4>
+                        <span class="muted">Video pitch and January PPT</span>
+                    </Stack>
+                    <Flex gap="s4" style="flex-wrap: wrap;">
+                        <Button variant="secondary" href="https://lien-vers-ta-video" target="_blank" icon={ArrowRight}>Video Pitch (2-3 min)</Button>
+                        <!-- <Button href="/ppp/january-presentation.pdf" target="_blank">January Slides (PPT/PDF)</Button> -->
+                    </Flex>
+                </Stack>
+            </Frame>
+        </Flex>
+
+        <!-- 4. Mobilité, Carbone & Networking -->
+        <Frame style="flex: 1 1 100%">
+            <Stack gap="s2" paddingVertical="zero">
+                <Stack gap="zero" paddingVertical="zero">
+                    <h4>Mobility</h4>
+                    <span class="muted">Roadmap, carbon footprint & networking</span>
+                </Stack>
+                <Flex gap="s4" style="flex-wrap: wrap;">
+                    <Button href="#mobility">Mobility Section</Button>
+                    <Button href="/ppp/mobility-roadmap.pdf" target="_blank">Roadmap & CO₂</Button>
+                    <Button href="/ppp/mjg-certificate.pdf" target="_blank">MJG Certificate</Button>
+                </Flex>
+            </Stack>
+        </Frame>
+
+        <!-- 5. Liens rapides vers les autres onglets requis -->
+        <Frame style="flex: 1 1 100%">
+            <Flex justify="space-between" align="center" style="flex-wrap: wrap; gap: var(--size-s3);">
+                <span><b>Other Required Tabs:</b></span>
+                <Flex gap="s4" style="flex-wrap: wrap;">
+                    <Button variant="variant" href="#Projets" icon={ArrowRight}>Technical Projects</Button>
+                    <Button variant="variant" href="#rse" icon={ArrowRight}>RSE & Civic Engagement</Button>
+                </Flex>
+            </Flex>
+        </Frame>
+    </Flex>
+</Stack>
 
 <Stack>
     <h2 use:typewriter={{ duration: 1500, inViewOptions: { threshold: 0.5 } }}>
@@ -157,7 +240,7 @@
                 description="Entropix is a 2D grid-based particle simulation game developed in C++."
                 href="/projects"
             />
-            <Frame style="flex-grow: 1;">
+            <Frame>
                 <Flex direction="column" justify="center" style="flex-grow: 1; height: 100%;">
                     <span style="font-family: 'Space Mono'; font-size: 1.5 rem"><b>{t('seeprojectsdesc', $locale)}</b></span>
                     <Button href="/projects" icon={ArrowRight}>
@@ -216,7 +299,7 @@
         <h3 style="margin-top: var(--size-s6);">{t('interests.volunteeringtitle', $locale)}</h3>
         <p>{@html t('interests.volunteeringdesc', $locale)}</p>
 
-        <Stack gap="s1" style="margin-top: var(--size-s3);">
+        <Stack gap="s1" id="rse" style="margin-top: var(--size-s3);">
             {#each volunteering as v}
                 <div>
                     <Flex justify="space-between" align="center">
@@ -236,7 +319,7 @@
     </Stack>
 </Stack>
 
-<Stack>
+<Stack id="mobility">
     <h2>{t('sections.mobility', $locale)}</h2>
     <p>{@html t('mobility.description', $locale)}</p>
 </Stack>

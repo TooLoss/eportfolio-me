@@ -16,7 +16,8 @@ const translations = {
             career: "Experience professionnel",
             interests: "Centres d'intérêt",
             contacts: "Contacts",
-            mobility: "Mobilité international"
+            mobility: "Mobilité international",
+            ppp: "Projet Professionnel (PPP)"
         },
         education: {
             current: "Actuel",
@@ -44,7 +45,7 @@ const translations = {
             volunteering: {
                 cdi: "<p>J'ai participé aux deux éditions du <a href='capitoledulibre.org'>Capitole du Libre</a>. En tant que bénévoles, nous aidons à installer et à maintenir le bon déroulement de l'événement. De nombreux acteurs du logiciel libre y tiennent des conférences.</p><p>Plus particulièrement, avec l'association <a href='https://net7.dev/'>net7</a>, nous tenons un stand d'Install Party. Nous y promouvons le logiciel libre, installons des distributions Linux pour le public et effectuons des réparations électroniques.</p>",
                 thcon: "Participation à l'organisation de la THcon en tant que bénévole. Participation aux conférences, ateliers techniques et échanges avec des professionnels du secteur.",
-                swerc: "PremièTUDIANT re participation prochaine à cette prestigieuse compétition de programmation algorithmique (SWERC), représentant l'école dans la résolution de problèmes complexes sous contrainte de temps."
+                swerc: "<p>En tant que trésorier de l'association <a href='https://net7.dev/' target='_blank' style='text-decoration: underline;'>net7</a>, j'ai pris l'initiative d'organiser notre participation au SWERC, une compétition internationale de programmation compétitive. Grâce au soutien financier de l'école et à une gestion en totale autonomie, nous avons relevé ce défi de bout en bout.</p><p>Même face à quelques imprévus logistiques, comme rater notre bus, nous avons su garder notre sang-froid et rebondir efficacement. Cette première expérience marque un véritable précédent pour l'association : nous avons atteint nos objectifs et sommes très fiers du chemin parcouru. Maintenant que nous savons ce niveau accessible, nous avons hâte de revenir encore plus forts l'année prochaine !</p>",
             }
         },
         courses: {
@@ -78,7 +79,8 @@ const translations = {
             career: "Career Development",
             interests: "Interest",
             contacts: "Contacts",
-            mobility: "International Mobility"
+            mobility: "International Mobility",
+            ppp: "Professional Project (PPP)"
         },
         education: {
             current: "Present",
@@ -106,7 +108,7 @@ const translations = {
             volunteering: {
                 cdi: "<p>I participated in both editions of <a href='capitoledulibre.org'>Capitole du Libre</a>. As volunteers, we help set up and ensure the smooth running of the event. Many free software stakeholders hold conferences there.</p><p>More specifically, along with the <a href='[https://net7.dev/](https://net7.dev/)'>net7</a> association, we run an Install Party booth. There, we promote free software, install Linux distributions for the public, and perform electronics repairs.</p>",
                 thcon: "Volunteering in the organization of the THcon. Engagement within the cybersecurity community. Attending conferences, technical workshops, and networking with industry professionals.",
-                swerc: "Upcoming first-time participation in this prestigious competitive programming contest (SWERC), representing the school in solving complex algorithmic problems under tight time constraints."
+                swerc: "<p>As treasurer of <a href='https://net7.dev/' target='_blank' style='text-decoration: underline;'>net7</a>, I took the initiative to organize our participation in SWERC, a prestigious international competitive programming contest. With financial support from our school and full autonomy throughout the preparation, we tackled this challenge from start to finish.</p><p>Even when facing unexpected logistical hurdles, like missing our bus, we stayed resourceful and handled the situation smoothly. This milestone sets a real precedent for the association: we met our goals and are truly proud of how far we've come. Now that we know this level is within reach, we're eager to come back even stronger next year!</p>",
             }
         },
         courses: {
