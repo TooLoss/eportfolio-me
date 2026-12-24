@@ -142,8 +142,8 @@
                 <Flex gap="s4" style="flex-wrap: wrap;">
                     <Button variant="secondary" href={resumeLinkFR} target="_blank">CV (FR)</Button>
                     <Button variant="secondary" href={resumeLinkEN} target="_blank">CV (EN)</Button>
-                    <Button href="/ppp/cover-letter.pdf" target="_blank">Cover Letter</Button>
-                    <Button href="/ppp/job-ad.pdf" target="_blank">Job Ad</Button>
+                    <Button variant="variant" href="" target="_blank">Cover Letter</Button>
+                    <Button variant="variant" href="https://www.irit.fr/faire-son-stage-a-lirit/" target="_blank">Job Ad</Button>
                 </Flex>
             </Stack>
         </Frame>
@@ -157,8 +157,8 @@
                         <span class="muted">Internship reports & LinkedIn profile</span>
                     </Stack>
                     <Flex gap="s4" style="flex-wrap: wrap;">
-                        <Button href="#experience" target="_blank">Internship Report</Button>
-                        <Button href="https://www.linkedin.com/in/TON-LIEN" target="_blank" icon={SquareArrowUpRightExit}>LinkedIn</Button>
+                        <Button variant="variant" href="#experience">Internship Report</Button>
+                        <Button variant="secondary" href="https://www.linkedin.com/in/TON-LIEN" target="_blank" icon={SquareArrowUpRightExit}>LinkedIn</Button>
                     </Flex>
                 </Stack>
             </Frame>
@@ -186,9 +186,9 @@
                     <span class="muted">Roadmap, carbon footprint & networking</span>
                 </Stack>
                 <Flex gap="s4" style="flex-wrap: wrap;">
-                    <Button href="#mobility">Mobility Section</Button>
-                    <Button href="/ppp/mobility-roadmap.pdf" target="_blank">Roadmap & CO₂</Button>
-                    <Button href="/ppp/mjg-certificate.pdf" target="_blank">MJG Certificate</Button>
+                    <Button variant="variant" href="#mobility">Mobility Section</Button>
+                    <!-- <Button href="/ppp/mobility-roadmap.pdf" target="_blank">Roadmap & CO₂</Button> -->
+                    <!-- <Button href="/ppp/mjg-certificate.pdf" target="_blank">MJG Certificate</Button> -->
                 </Flex>
             </Stack>
         </Frame>
@@ -198,8 +198,8 @@
             <Flex justify="space-between" align="center" style="flex-wrap: wrap; gap: var(--size-s3);">
                 <span><b>Other Required Tabs:</b></span>
                 <Flex gap="s4" style="flex-wrap: wrap;">
-                    <Button variant="variant" href="#Projets" icon={ArrowRight}>Technical Projects</Button>
-                    <Button variant="variant" href="#rse" icon={ArrowRight}>RSE & Civic Engagement</Button>
+                    <Button variant="variant" href="#Projets">Technical Projects</Button>
+                    <Button variant="variant" href="#rse">RSE & Civic Engagement</Button>
                 </Flex>
             </Flex>
         </Frame>
