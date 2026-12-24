@@ -126,6 +126,8 @@
         Direct links to all required documents and sections for the ENSEEIHT PPP evaluation.
     </span>
 
+    Note : This section will soon be ready.
+
     <Flex style="flex-wrap: wrap; gap: var(--size-s3);">
         <!-- 1. Dossier de candidature -->
         <Frame style="flex: 1 1 100%">
