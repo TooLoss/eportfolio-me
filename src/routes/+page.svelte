@@ -57,6 +57,9 @@
             year: 'numeric'
         }).format(date);
     }
+
+    const resumeLinkFR: string = "http://typst.bilele.tech/resume-resume-fr.pdf";
+    const resumeLinkEN: string = "";
 </script>
 
 <svelte:head>
@@ -102,7 +105,7 @@
                 </Flex>
                 <Flex>
                     <!-- resume -->
-                    <Button variant="default" target="_blank" href="/cv-fr.pdf">{t('hero.resume', $locale)}</Button>
+                    <Button variant="default" target="_blank" href={resumeLinkFR}>{t('hero.resume', $locale)}</Button>
                 </Flex>
             </Stack>
         </Frame>
@@ -137,8 +140,8 @@
                     <span class="muted">Job ad, Cover Letter & CV (FR / EN)</span>
                 </Stack>
                 <Flex gap="s4" style="flex-wrap: wrap;">
-                    <Button variant="secondary" href="/ppp/cv-fr.pdf" target="_blank">CV (FR)</Button>
-                    <Button variant="secondary" href="/ppp/cv-en.pdf" target="_blank">CV (EN)</Button>
+                    <Button variant="secondary" href={resumeLinkFR} target="_blank">CV (FR)</Button>
+                    <Button variant="secondary" href={resumeLinkEN} target="_blank">CV (EN)</Button>
                     <Button href="/ppp/cover-letter.pdf" target="_blank">Cover Letter</Button>
                     <Button href="/ppp/job-ad.pdf" target="_blank">Job Ad</Button>
                 </Flex>
@@ -154,7 +157,7 @@
                         <span class="muted">Internship reports & LinkedIn profile</span>
                     </Stack>
                     <Flex gap="s4" style="flex-wrap: wrap;">
-                        <Button href="/ppp/internship-report.pdf" target="_blank">Internship Report</Button>
+                        <Button href="#experience" target="_blank">Internship Report</Button>
                         <Button href="https://www.linkedin.com/in/TON-LIEN" target="_blank" icon={SquareArrowUpRightExit}>LinkedIn</Button>
                     </Flex>
                 </Stack>
@@ -203,7 +206,7 @@
     </Flex>
 </Stack>
 
-<Stack>
+<Stack id="experience">
     <h2 use:typewriter={{ duration: 1500, inViewOptions: { threshold: 0.5 } }}>
         {t('sections.career', $locale)}
     </h2>
